@@ -4,4 +4,5 @@ Welcome to the f3f-arduino-timing wiki!
 On terminal
 ```
 sudo chmod a+rw /dev/ttyUSB0
+sudo usermod -a -G dialout $USER
 ```
